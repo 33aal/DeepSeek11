@@ -1,0 +1,10 @@
+{
+  "name": "DeepSeek 4.1 Mobile Concept",
+  "short_name": "DeepSeek",
+  "description": "DeepSeek 4.1 移动端聊天界面概念原型",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fafbfc",
+  "theme_color": "#f7f8fa",
+  "icons": []
+}

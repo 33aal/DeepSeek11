@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fa">
+  <meta name="description" content="DeepSeek 4.1 移动端聊天界面概念原型">
+  <title>DeepSeek 4.1 · 移动端</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="聊天侧栏">
+      <div class="sidebar-top">
+        <a class="brand" href="#" aria-label="DeepSeek 首页">
+          <span class="brand-mark" aria-hidden="true">✳</span>
+          <span>DeepSeek</span>
+        </a>
+        <button class="icon-button close-sidebar" id="closeSidebar" aria-label="关闭侧栏">✕</button>
+      </div>
+      <button class="new-chat" id="newChat"><span aria-hidden="true">＋</span> 新建对话</button>
+      <p class="sidebar-label">最近</p>
+      <button class="history-item active"><span aria-hidden="true">◷</span> 欢迎使用 DeepSeek</button>
+      <div class="sidebar-spacer"></div>
+      <div class="profile-card">
+        <div class="avatar">D</div>
+        <div><strong>访客</strong><small>本地演示</small></div>
+        <span class="profile-more">···</span>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button class="icon-button menu-button" id="openSidebar" aria-label="打开侧栏">☰</button>
+        <button class="model-picker" aria-label="当前模型">
+          <span class="model-name">DeepSeek 4.1</span><span class="model-tag">概念版</span><span class="chevron">⌄</span>
+        </button>
+        <button class="icon-button share-button" id="shareButton" aria-label="分享页面" title="分享">↗</button>
+      </header>
+
+      <section class="conversation" id="conversation" aria-live="polite">
+        <div class="welcome" id="welcome">
+          <div class="welcome-symbol" aria-hidden="true">✳</div>
+          <h1>你好，今天有什么<br class="mobile-break">想一起探索的？</h1>
+          <p>我是 DeepSeek 4.1 移动端概念界面</p>
+          <div class="suggestions">
+            <button class="suggestion" data-prompt="帮我制定一个高效的每日学习计划"><span class="suggestion-icon blue">▤</span><span><strong>制定学习计划</strong><small>把目标变成可执行的步骤</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="用简单的例子解释什么是大语言模型"><span class="suggestion-icon violet">⌘</span><span><strong>解释一个新概念</strong><small>复杂知识，也可以简单理解</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="给我一些周末放松又不无聊的活动建议"><span class="suggestion-icon orange">✧</span><span><strong>寻找灵感</strong><small>从一个问题开始自由探索</small></span><span class="suggestion-arrow">↗</span></button>
+            <button class="suggestion" data-prompt="写一个 JavaScript 函数，检查字符串是否为回文"><span class="suggestion-icon green">&lt;/&gt;</span><span><strong>写点代码</strong><small>一起拆解问题并动手实现</small></span><span class="suggestion-arrow">↗</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages"></div>
+      </section>
+
+      <form class="composer-wrap" id="chatForm">
+        <div class="composer">
+          <textarea id="messageInput" rows="1" placeholder="给 DeepSeek 发送消息" aria-label="输入消息"></textarea>
+          <div class="composer-actions">
+            <span class="demo-indicator"><span></span> 演示模式</span>
+            <button class="send-button" id="sendButton" type="submit" aria-label="发送消息" disabled>↑</button>
+          </div>
+        </div>
+        <p class="disclaimer">演示原型 · 当前不会连接 DeepSeek 模型或发送数据</p>
+      </form>
+    </main>
+  </div>
+  <div class="scrim" id="scrim"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
